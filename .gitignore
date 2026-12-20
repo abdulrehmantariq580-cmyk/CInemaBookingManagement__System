@@ -1,0 +1,12 @@
+# Maven build output
+target/
+
+# Local SQLite data and runtime files
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Downloaded movie artwork and user-uploaded posters; keep project branding
+src/main/resources/images/*
+!src/main/resources/images/logo.png
